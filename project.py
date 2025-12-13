@@ -57,7 +57,7 @@ def get_time_by_country(user_input):
     return None
 
 # --- Configure Gemini 
-genai.configure(api_key="AIzaSyC7GmfMtLnU7vX8BLfj_D76PNnOoOpO8Gc")  # Replace with your actual key
+genai.configure(api_key="YOUR OWN API KEY")  # Replace with your actual key
 model = genai.GenerativeModel("gemini-2.5-flash") 
 
 # --- GUI Setup ---
@@ -113,5 +113,6 @@ send_btn.pack(side="left", padx=(5, 10))
 
 
 bot.mainloop()
+
 
 
